@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #14213D;
+  --color-primary: #3454D1;
+  --color-soft: #E4EAFF;
+  --color-cream: #FBF8F1;
+  --color-accent: #F4B740;
+  --font-sans: 'Poppins', sans-serif;
+}
+
+@keyframes skill-loop {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.skill-track {
+  animation: skill-loop 18s linear infinite;
+}
+
+.skill-track:hover {
+  animation-play-state: paused;
+}
